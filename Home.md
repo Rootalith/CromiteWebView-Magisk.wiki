@@ -88,9 +88,12 @@ CromiteWebView-Magisk is a **privacy-enhanced** WebView solution for rooted Andr
 ### Supported ROMs
 | ROM | Status | Notes |
 |-----|--------|-------|
-| LineageOS | ✅ Full | Vanilla & GApps |
-| Pixel Experience | ✅ Full | - |
-| MIUI | ⚠️ Not Tested | ⚠️ Not Tested |
+| Evolution X | ✅ Full support | Tested v9.7+ |
+| LineageOS | ✅ Works | ✅ Works |
+| DrepFest | ✅ Works |  Tested 15.1 |
+| MIUI | ⚠️ Not Tested | Not Tested |
+| Stock AOSP | ✅ Full support | Android 8.0+ |
+
 
 ### Verified Devices
 - Google Pixel 3-7
