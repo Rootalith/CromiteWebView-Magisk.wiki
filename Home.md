@@ -88,9 +88,9 @@ CromiteWebView-Magisk is a **privacy-enhanced** WebView solution for rooted Andr
 ### Supported ROMs
 | ROM | Status | Notes |
 |-----|--------|-------|
-| LineageOS | ✅ Full | Requires GApps |
+| LineageOS | ✅ Full | Vanilla & GApps |
 | Pixel Experience | ✅ Full | - |
-| MIUI | ⚠️ Partial | Disable MIUI optimization |
+| MIUI | ⚠️ Not Tested | ⚠️ Not Tested |
 
 ### Verified Devices
 - Google Pixel 3-7
@@ -135,10 +135,10 @@ cat /data/adb/magisk_debug.log
 
 ## ❓ Frequently Asked Questions
 ### Q: Does this pass SafetyNet?
-**A:** Yes, when using Magisk Hide/DenyList properly.
+**A:** This is Webview Not Require any SafetyNet.
 
 ### Q: How often is Cromite updated?
-**A:** Weekly, with Chromium security updates.
+**A:** Depends on Cromite Dev Updates.
 
 ### Q: Can I use this with non-root solutions?
 **A:** No, root is required for WebView replacement.
