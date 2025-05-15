@@ -95,7 +95,7 @@ CromiteWebView-Magisk is a **privacy-enhanced** WebView solution for rooted Andr
 ### Verified Devices
 - Google Pixel 3-7
 - OnePlus 7T-10 Pro
-- Xiaomi devices (see [MIUI notes](#miui-special-notes))
+- Xiaomi devices 11t pro & poco m6 pro
 
 ---
 
